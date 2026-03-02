@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swiftearn Hub</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<div class="container">
+
+    <!-- Logo -->
+    <div class="logo-container">
+        <img src="logo.png" alt="Swiftearn Hub Logo" id="botLogo">
+    </div>
+
+    <h1 id="welcome">Welcome to Swiftearn Hub</h1>
+    <p id="usernameText">Loading...</p>
+
+    <!-- Channel Join Block -->
+    <div id="access-block" class="access-block">
+        <p>🚨 You must join our Telegram channel to continue!</p>
+        <a href="https://t.me/+jrRhFbLsaFllN2Jk" target="_blank">
+            <button>Join Channel</button>
+        </a>
+    </div>
+
+    <!-- Main App Content -->
+    <div id="main-content" style="display:none;">
+        <div class="balance">
+            <h3>Your Balance</h3>
+            <p>Coins: <span id="coinCount">0</span></p>
+            <button id="withdrawButton">Withdraw Coins 💸</button>
+        </div>
+
+        <div class="tap-earn">
+            <h3>Tap to Earn Coins</h3>
+            <button id="tapButton">Tap to Earn 🎉</button>
+        </div>
+
+        <div class="task-history">
+            <h3>Task History</h3>
+            <ul id="taskList"></ul>
+        </div>
+
+        <div id="monetag-offers">
+            <script src='//libtl.com/sdk.js' data-zone='10670984' data-sdk='show_10670984'></script>
+        </div>
+
+        <div class="referral">
+            <h3>Your Referral Link</h3>
+            <input type="text" id="referralLink" readonly>
+            <button onclick="copyReferral()">Copy Link</button>
+        </div>
+    </div>
+
+    <!-- Admin Unlock Button -->
+    <button id="unlockAdminBtn" style="margin-top: 15px;">🔑 Unlock Admin Panel</button>
+
+    <!-- Admin Panel -->
+    <div id="adminEditPanel" style="display:none; border: 2px dashed #f59e0b; padding: 10px; margin-top: 15px;">
+        <h3>Admin Edit Panel</h3>
+        <label>Welcome Message: <input type="text" id="editWelcomeText"></label><br><br>
+        <label>Daily Login Reward: <input type="number" id="editDailyReward"></label><br><br>
+        <label>Tap Reward: <input type="number" id="editTapReward"></label><br><br>
+        <label>Referral Bot Username: <input type="text" id="editBotUsername"></label><br><br>
+        <label>Monetag Zone ID: <input type="text" id="editMonetagZone"></label><br><br>
+        <label>Upload Logo: <input type="file" id="uploadLogo" accept="image/*"></label><br><br>
+        <button id="saveAdminChanges">Save Changes</button>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
